@@ -1,0 +1,24 @@
+.hotel-hero img{
+	width:100%;
+	height:420px;
+	object-fit: cover;
+	display:block;
+}
+
+.hotel-meta{
+	color:var(--muted);
+	font-size:0.95rem;
+	margin-bottom:12px;
+}
+
+.facility-list{
+	list-style:disc;
+	margin-left:18px;
+	color:#111827;
+}
+
+.other-rooms{
+	display:grid;
+	grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+	gap:16px;
+}

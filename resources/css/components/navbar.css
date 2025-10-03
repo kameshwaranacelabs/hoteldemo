@@ -1,0 +1,19 @@
+.navbar{
+	disply:flex;
+	align-items:center;
+	justify-content:space-between;
+	padding:14px 20px;
+	background:#fff;
+	border-radius:var(--radius);
+	box-shadow:var(--shadow);
+}
+
+.navbar a{
+	color:#0f172a;
+	text-decoration:none;
+	margin-left:1rem;
+}
+
+.navbar a:hover{
+	color:var(--primary);
+}

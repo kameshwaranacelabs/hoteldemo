@@ -1,0 +1,18 @@
+@import 'tailwindcss';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@import './base/variables.css';
+@import './base/typography.css';
+@import './base/utilities.css';
+
+
+@import './components/navbar.css';
+@import './components/cards.css';
+@import './components/footer.css';
+
+
+@import './pages/hotels.css';
